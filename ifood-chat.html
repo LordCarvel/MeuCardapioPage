@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Hosts the official iFood Widget for the desktop app, which runs from file:// (origin "null") where the Widget cannot complete its handshake. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://widgets.ifood.com.br; style-src 'self' 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src https: data:; connect-src https://*.ifood.com.br; frame-src https://*.ifood.com.br; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Chat iFood</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #fff; font-family: Arial, Helvetica, sans-serif; color: #1f2937; }
+      #status { position: fixed; top: 0; left: 0; right: 0; padding: 10px 16px; background: #fff7e0; border-bottom: 1px solid #f0d58c; text-align: center; font-size: 13px; }
+      #status[hidden] { display: none; }
+      #widget { position: fixed; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="status" role="status">Carregando o chat oficial do iFood…</div>
+    <div id="widget"></div>
+    <script src="https://widgets.ifood.com.br/widget.js"></script>
+    <script src="ifood-chat.js"></script>
+  </body>
+</html>
