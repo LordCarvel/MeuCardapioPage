@@ -1,0 +1,15 @@
+{
+  "name": "MeuCardapio Totem",
+  "short_name": "Totem",
+  "description": "Autoatendimento da loja no tablet.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#f6f4f1",
+  "theme_color": "#1f1a17",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "../brand/meucardapio-mark.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}
